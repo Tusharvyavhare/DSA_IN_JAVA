@@ -70,7 +70,7 @@ Java-DSA/
 * Functions
 * Arrays
 * Strings
-* OOP Concepts
+* OOP concepts
 
 ### ✅ Data Structures
 

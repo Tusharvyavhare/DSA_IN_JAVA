@@ -109,37 +109,8 @@ Java-DSA/
 
 ---
 
-# 📈 Progress Tracker
 
-| Topic               | Status |
-| ------------------- | ------ |
-| Java Basics         | ✅      |
-| Arrays              | ✅      |
-| Strings             | ✅      |
-| Searching           | ✅      |
-| Sorting             | ✅      |
-| Recursion           | ⏳      |
-| Linked List         | ⏳      |
-| Stack               | ⏳      |
-| Queue               | ⏳      |
-| Trees               | ⏳      |
-| Graph               | ⏳      |
-| Dynamic Programming | ⏳      |
 
----
-
-# 💡 Coding Platforms
-
-Problems are practiced from:
-
-* LeetCode
-* GeeksforGeeks
-* HackerRank
-* CodeStudio
-* InterviewBit
-* Codeforces
-
----
 
 # ⚡ Time Complexity Cheat Sheet
 
@@ -174,19 +145,5 @@ Problems are practiced from:
 * Maintain Consistent Coding Practice
 
 ---
-
-# 🤝 Contributions
-
-Suggestions, improvements, and discussions are always welcome.
-
-If you find this repository useful, consider giving it a ⭐.
-
----
-
-
-
----
-
-
 
 *"Consistency beats intensity. One problem solved today becomes experience tomorrow."* 🚀

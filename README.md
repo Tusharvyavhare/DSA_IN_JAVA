@@ -175,14 +175,7 @@ Problems are practiced from:
 
 ---
 
-# 🤝 Contributions
-
-Suggestions, improvements, and discussions are always welcome.
-
-If you find this repository useful, consider giving it a ⭐.
-
----
-
+created a branch containg both the searching algorithms in java programming
 
 
 ---
